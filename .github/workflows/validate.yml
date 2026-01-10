@@ -16,6 +16,8 @@ jobs:
   validate-json:
     name: Validate JSON Files
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     
     steps:
     - name: Checkout code
@@ -110,6 +112,8 @@ jobs:
   report-status:
     name: Report Validation Status
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     needs: validate-json
     if: always()
     
