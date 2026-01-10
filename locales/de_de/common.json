@@ -1,0 +1,15 @@
+{
+  "app.name": "Beyond Mines",
+  "app.welcome": "Willkommen bei Beyond Mines!",
+  "app.loading": "Lädt...",
+  "menu.play": "Spielen",
+  "menu.settings": "Einstellungen",
+  "menu.exit": "Beenden",
+  "button.confirm": "Bestätigen",
+  "button.cancel": "Abbrechen",
+  "button.save": "Speichern",
+  "button.back": "Zurück",
+  "message.success": "Erfolg!",
+  "message.error": "Fehler",
+  "message.warning": "Warnung"
+}

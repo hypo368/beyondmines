@@ -1,0 +1,10 @@
+{
+  "item.example_pickaxe": "Example Pickaxe",
+  "item.example_pickaxe.desc": "A basic pickaxe for mining",
+  "item.example_sword": "Example Sword",
+  "item.example_sword.desc": "A basic sword for combat",
+  "item.example_ore": "Example Ore",
+  "item.example_ore.desc": "Raw ore that can be smelted",
+  "item.example_ingot": "Example Ingot",
+  "item.example_ingot.desc": "Processed metal ingot"
+}

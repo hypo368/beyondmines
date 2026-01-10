@@ -1,0 +1,124 @@
+name: Validate Translations
+
+on:
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'locales/**/*.json'
+      - 'templates/**/*.json'
+  push:
+    branches: [ main ]
+    paths:
+      - 'locales/**/*.json'
+      - 'templates/**/*.json'
+
+jobs:
+  validate-json:
+    name: Validate JSON Files
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        
+    - name: Validate JSON syntax
+      run: |
+        echo "Validating JSON files..."
+        find locales templates -name "*.json" -type f | while read file; do
+          echo "Checking $file"
+          if ! jq empty "$file" 2>/dev/null; then
+            echo "❌ Invalid JSON in $file"
+            exit 1
+          else
+            echo "✅ Valid JSON: $file"
+          fi
+        done
+        echo "All JSON files are valid!"
+        
+    - name: Check for duplicate keys
+      run: |
+        echo "Checking for duplicate keys in JSON files..."
+        find locales -name "*.json" -type f | while read file; do
+          echo "Checking $file for duplicate keys"
+          if jq -e 'keys | group_by(.) | map(select(length > 1)) | length > 0' "$file" > /dev/null; then
+            echo "❌ Duplicate keys found in $file"
+            exit 1
+          fi
+        done
+        echo "No duplicate keys found!"
+        
+    - name: Validate file structure
+      run: |
+        echo "Validating translation file structure..."
+        
+        # Check that all required files exist in each locale
+        REQUIRED_FILES=("common.json" "items.json" "blocks.json" "quests.json" "gui.json" "tooltips.json")
+        
+        for locale_dir in locales/*/; do
+          locale=$(basename "$locale_dir")
+          echo "Checking locale: $locale"
+          
+          for file in "${REQUIRED_FILES[@]}"; do
+            if [ ! -f "$locale_dir$file" ]; then
+              echo "❌ Missing $file in $locale"
+              exit 1
+            fi
+          done
+          
+          echo "✅ All required files present in $locale"
+        done
+        
+        echo "File structure validation complete!"
+        
+    - name: Check consistency across languages
+      run: |
+        echo "Checking key consistency across languages..."
+        
+        # Get all locale directories
+        locales=(locales/*/)
+        
+        # Check each file type
+        for file_type in common items blocks quests gui tooltips; do
+          echo "Checking $file_type.json consistency..."
+          
+          # Get keys from English (reference)
+          if [ -f "locales/en_us/${file_type}.json" ]; then
+            en_keys=$(jq -r 'keys[]' "locales/en_us/${file_type}.json" | sort)
+            
+            # Compare with other languages
+            for locale_dir in "${locales[@]}"; do
+              locale=$(basename "$locale_dir")
+              if [ "$locale" != "en_us" ] && [ -f "${locale_dir}${file_type}.json" ]; then
+                locale_keys=$(jq -r 'keys[]' "${locale_dir}${file_type}.json" | sort)
+                
+                if [ "$en_keys" != "$locale_keys" ]; then
+                  echo "⚠️  Warning: Key mismatch in $locale/${file_type}.json"
+                  echo "This may indicate missing or extra translations"
+                fi
+              fi
+            done
+          fi
+        done
+        
+        echo "Consistency check complete!"
+
+  report-status:
+    name: Report Validation Status
+    runs-on: ubuntu-latest
+    needs: validate-json
+    if: always()
+    
+    steps:
+    - name: Check validation result
+      run: |
+        if [ "${{ needs.validate-json.result }}" == "success" ]; then
+          echo "✅ All validation checks passed!"
+        else
+          echo "❌ Validation failed. Please check the logs above."
+          exit 1
+        fi

@@ -1,0 +1,10 @@
+{
+  "item.example_pickaxe": "Пример Кирки",
+  "item.example_pickaxe.desc": "Базовая кирка для добычи",
+  "item.example_sword": "Пример Меча",
+  "item.example_sword.desc": "Базовый меч для боя",
+  "item.example_ore": "Пример Руды",
+  "item.example_ore.desc": "Необработанная руда, которую можно переплавить",
+  "item.example_ingot": "Пример Слитка",
+  "item.example_ingot.desc": "Обработанный металлический слиток"
+}

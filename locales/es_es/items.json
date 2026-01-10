@@ -1,0 +1,10 @@
+{
+  "item.example_pickaxe": "Pico de Ejemplo",
+  "item.example_pickaxe.desc": "Un pico básico para minar",
+  "item.example_sword": "Espada de Ejemplo",
+  "item.example_sword.desc": "Una espada básica para combate",
+  "item.example_ore": "Mineral de Ejemplo",
+  "item.example_ore.desc": "Mineral en bruto que puede ser fundido",
+  "item.example_ingot": "Lingote de Ejemplo",
+  "item.example_ingot.desc": "Lingote de metal procesado"
+}

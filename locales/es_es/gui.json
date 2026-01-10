@@ -1,0 +1,12 @@
+{
+  "gui.inventory": "Inventario",
+  "gui.crafting": "Fabricación",
+  "gui.furnace": "Horno",
+  "gui.chest": "Cofre",
+  "gui.settings.title": "Configuración",
+  "gui.settings.video": "Configuración de Vídeo",
+  "gui.settings.audio": "Configuración de Audio",
+  "gui.settings.controls": "Controles",
+  "gui.progress": "Progreso: %s%%",
+  "gui.level": "Nivel: %s"
+}

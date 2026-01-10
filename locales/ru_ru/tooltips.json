@@ -1,0 +1,12 @@
+{
+  "tooltip.durability": "Прочность: %s/%s",
+  "tooltip.damage": "Урон: %s",
+  "tooltip.defense": "Защита: %s",
+  "tooltip.rarity.common": "Обычный",
+  "tooltip.rarity.uncommon": "Необычный",
+  "tooltip.rarity.rare": "Редкий",
+  "tooltip.rarity.epic": "Эпический",
+  "tooltip.rarity.legendary": "Легендарный",
+  "tooltip.hold_shift": "Удерживайте SHIFT для доп. информации",
+  "tooltip.right_click": "ПКМ для использования"
+}

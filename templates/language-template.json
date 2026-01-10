@@ -1,0 +1,22 @@
+{
+  "language": {
+    "name": "Language Name (e.g., English, Deutsch, Español)",
+    "code": "language_code (e.g., en_us, de_de, es_es)",
+    "region": "Region (e.g., United States, Germany, Spain)"
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "contributors": [
+      "Your Name <email@example.com>"
+    ],
+    "last_updated": "YYYY-MM-DD"
+  },
+  "example_keys": {
+    "welcome_message": "Translate this text to your language",
+    "button.confirm": "Confirm",
+    "button.cancel": "Cancel",
+    "message.success": "Operation completed successfully!",
+    "message.error": "An error occurred. Please try again."
+  },
+  "notes": "Use this template as a reference for creating new translation files. Each JSON file should contain key-value pairs where keys remain in English and values are translated to the target language."
+}

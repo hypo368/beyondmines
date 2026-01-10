@@ -1,0 +1,10 @@
+{
+  "block.example_ore": "Пример Рудного Блока",
+  "block.example_ore.desc": "Блок, содержащий ценную руду",
+  "block.example_stone": "Пример Камня",
+  "block.example_stone.desc": "Базовый каменный блок",
+  "block.example_machine": "Пример Машины",
+  "block.example_machine.desc": "Машина для обработки материалов",
+  "block.example_chest": "Пример Сундука",
+  "block.example_chest.desc": "Контейнер для хранения"
+}

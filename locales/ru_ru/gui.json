@@ -1,0 +1,12 @@
+{
+  "gui.inventory": "Инвентарь",
+  "gui.crafting": "Создание",
+  "gui.furnace": "Печь",
+  "gui.chest": "Сундук",
+  "gui.settings.title": "Настройки",
+  "gui.settings.video": "Настройки Видео",
+  "gui.settings.audio": "Настройки Аудио",
+  "gui.settings.controls": "Управление",
+  "gui.progress": "Прогресс: %s%%",
+  "gui.level": "Уровень: %s"
+}

@@ -1,0 +1,12 @@
+{
+  "tooltip.durability": "Durabilidad: %s/%s",
+  "tooltip.damage": "Daño: %s",
+  "tooltip.defense": "Defensa: %s",
+  "tooltip.rarity.common": "Común",
+  "tooltip.rarity.uncommon": "Poco Común",
+  "tooltip.rarity.rare": "Raro",
+  "tooltip.rarity.epic": "Épico",
+  "tooltip.rarity.legendary": "Legendario",
+  "tooltip.hold_shift": "Mantén SHIFT para más información",
+  "tooltip.right_click": "Clic derecho para usar"
+}

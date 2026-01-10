@@ -1,0 +1,10 @@
+{
+  "block.example_ore": "Example Ore Block",
+  "block.example_ore.desc": "A block containing valuable ore",
+  "block.example_stone": "Example Stone",
+  "block.example_stone.desc": "Basic stone block",
+  "block.example_machine": "Example Machine",
+  "block.example_machine.desc": "A machine for processing materials",
+  "block.example_chest": "Example Chest",
+  "block.example_chest.desc": "Storage container"
+}

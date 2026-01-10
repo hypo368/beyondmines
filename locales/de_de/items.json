@@ -1,0 +1,10 @@
+{
+  "item.example_pickaxe": "Beispiel-Spitzhacke",
+  "item.example_pickaxe.desc": "Eine einfache Spitzhacke zum Abbauen",
+  "item.example_sword": "Beispiel-Schwert",
+  "item.example_sword.desc": "Ein einfaches Schwert für den Kampf",
+  "item.example_ore": "Beispiel-Erz",
+  "item.example_ore.desc": "Roherz, das geschmolzen werden kann",
+  "item.example_ingot": "Beispiel-Barren",
+  "item.example_ingot.desc": "Verarbeiteter Metallbarren"
+}
