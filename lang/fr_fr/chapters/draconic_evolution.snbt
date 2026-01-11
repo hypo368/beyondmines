@@ -1,0 +1,41 @@
+{
+	quest.097EC43A81762188.quest_desc: [""]
+	quest.097EC43A81762188.quest_subtitle: "Ingrédient de fabrication"
+	quest.264992B0F6D2E6F4.quest_desc: [
+		"Le &eCoeur de Dragon&r est donné par l'&dEnder Dragon&r."
+		""
+		"Faites réapparaître l'Ender Dragon pour obtenir plus de Coeurs de Dragon."
+	]
+	quest.264992B0F6D2E6F4.title: "&dCoeur brisé&r"
+	quest.3416BDAF787AC47C.quest_subtitle: "Le Gardien du Chaos se trouve à 10 000 blocs de distance à l'intérieur de l'End."
+	quest.3416BDAF787AC47C.title: "&dTuer le Gardien du Chaos&r"
+	quest.40309623FF2AF2BD.quest_desc: [
+		"Les &bMinerais Draconium&r and &bGéodes Draconium &r se trouvent dans la dimension de l'&dOtherside&r."
+		""
+		"Le Draconium est essentiel pour un équipement de fin de partie."
+	]
+	quest.40309623FF2AF2BD.quest_subtitle: "Trouvé dans la dimension de l'Otherside"
+	quest.40309623FF2AF2BD.title: "&dL'Evolution Draconique commence&r"
+	quest.4588730A920C2B40.title: "Niveau Chaotique"
+	quest.5179780B4F5DDDA0.quest_desc: [
+		"Placee un &bFusion Core&r et un &bInjecteur de fabrication par fusion&r à deux blocs de votre noyau de fusion."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"&eExemple de recette pour une épée de wyverne:&r"
+		""
+		"1. Placez une épée en diamant dans le noyau de fusion.."
+		""
+		"2. Placez un noyau de Draconium,"
+		"   &o2x&r Lingots de Draconium,"
+		"   &o2x&r Cristaux relais d'énergie de base,"
+		"   Contrôleur d'énergie Wyvern"
+		"dans l'&bInjecteur de fabrication par fusion&r."
+		""
+		"Assurez-vous que les injecteurs sont &calimentés avec de l'énergie&r."
+	]
+	quest.5179780B4F5DDDA0.title: "Fusion de Draconium"
+	quest.717F9794EC6657A6.title: "Fusion de Wyvern"
+	task.7BAA41AE003BAE6B.title: "Entrez dans l'End"
+}

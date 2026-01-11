@@ -1,0 +1,33 @@
+{
+	quest.103AA33AE9A749BD.quest_desc: [
+		"&eFlux Networks&r vous permet de créer et de gérer des &bRéseaux d’Énergie Sans Fil&r, éliminant le besoin de câbles."
+		""
+		"Une &dUsine de Taille de Pierre&r pour la production d’Obsidienne peut être utile."
+	]
+	quest.103AA33AE9A749BD.quest_subtitle: "Faites fondre de l’&bObsidienne&r pour obtenir de la &ePoussière de Flux&r."
+	quest.103AA33AE9A749BD.title: "Flux, Flux, Flux!"
+	quest.3AECFEDD0EFB9D9C.quest_desc: [
+		"Requis pour activer la &dcharge d’inventaire&r &dinterdimensionnelle&r."
+		""
+		"La charge de l’inventaire peut être configurée dans l’onglet de Charge Sans Fil."
+		""
+		""
+		"{@pagebreak}"
+		""
+		"&dUn seul contrôleur&r peut être connecté à un réseau à la fois."
+		""
+		"Le « &nOutput&r » du contrôleur fait référence à l’&cénergie fournie&r par le réseau via la Charge Sans Fil."
+		""
+		"Les &eRéseaux Flux&r ne nécessitent pas de Contrôleur Flux pour fonctionner&r."
+	]
+	quest.7AF34FBFE7DFB406.quest_desc: ["Stocke de l’&cénergie&r pour votre &eRéseau Flux&r."]
+	quest.7F557D82F7221635.quest_desc: [
+		"&e&lPrise Flux&r&r"
+		"Prend de l’énergie de votre source d’alimentation et l’ajoute à votre &dRéseau Flux&r."
+		""
+		"&e&lPoint Flux&r&r"
+		"Fournit de l’&énergie&r aux blocs connectés."
+	]
+	quest.7F557D82F7221635.title: "Énergie Interdimensionnelle"
+	task.53F6E9B1AB7556FF.title: "Fabriquez une Prise Flux"
+}

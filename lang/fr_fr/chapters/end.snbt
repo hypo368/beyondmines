@@ -1,0 +1,15 @@
+{
+	quest.0BEEC906FEC7B7E8.quest_desc: ["La dimension de l'End renferme des géodes de minerai d'uraninite, ce qui en fait un excellent endroit pour récolter ce minerai."]
+	quest.196023BD7BB276EB.quest_desc: ["L'Ender Dragon laisse tomber un Cœur de Dragon, essentiel pour la fabrication d'objets d'Évolution Draconique."]
+	quest.196023BD7BB276EB.title: "Tueur de Dragon"
+	quest.2F0255383ABBCD1A.title: "Boîte Shulker"
+	quest.6295FF1B7C1BE2B8.quest_desc: ["Une &dÉlytre&r peut être utilisée pour fabriquer un &eModule de Vol&r pour votre Plastron Draconique, ou être transformée en une &eÉlytre d’Âme&r."]
+	quest.721F10FDF23D55E7.quest_desc: ["Placez 4 &eCristaux de l’End&r, un de chaque côté du &dCadre du Portail de l’End&r, pour faire réapparaître le Dragon de l’End."]
+	quest.721F10FDF23D55E7.title: "Résurrection"
+	task.29DA68702218968D.title: "Tuer le Dragon de l'End"
+	task.37B633568636790E.title: "&dTrouver une Cité de l'End"
+	task.3E4E6C4310617333.title: "Trouver une Pyramide de l'End"
+	task.443089CF3A3B906B.title: "Entrer dans l'End"
+	task.4753AFDBB9B092EA.title: "Trouver un Chateau de l'End"
+	task.6E60D839E13A77B1.title: "Faire réapparaître le Dragon de l'End"
+}
